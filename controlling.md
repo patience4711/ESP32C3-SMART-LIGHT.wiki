@@ -1,0 +1,6 @@
+## means of controlling
+The lamp can be controlled in several ways. This makes it suitable for all of your applications. We also have the option to make it voice controlled via our domotica software.
+1. The webinterface. Via the webinterface we can put the lamp on/of and set the level. When we handle this, eventually timers that have switched on at this moment are disabled. Otherwise, when we switch the lamp off, the timer would put it on again.
+2. The optional buttons. When we click a button the lamp goes on or off regardless which button you use. If we hold a button, the level changes. I it goes higher, you can lower it with the other button, and vice versa. 
+3. Mosquitto. Sending in a message that contains the idx of the device and nvalue=1 in a valid json format, wil switch the lamp. Example {"idx":123,"nvalue":1} will switch the lamp on. This way we can make the lamp go on whem our domotica program sees motion via a sensor. Or other events that should trigger the lamp.
+4. Http. When we send an api like ip_of_esp32/SW=ON the lamp goes on, SW-OFF and it goes out. The level can be controlled like so: http://ip_of_esp32/get.Data?sldr=500 (max 8192)
