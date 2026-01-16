@@ -1,0 +1,8 @@
+## setting the timers
+In the relevant webui you can set 4 timers. You can choose wich timer you want to edit in the bar below. You can enable or disable the timer by checking the active checkbox. When you edit something, a save button will appear. When you click this, the timer is saved and calculated. If it should be on, according to the timer, the lamp goes on now.<br><br>
+
+## tips
+1.  In the page 'system' you can view the time of sunrise and sunset for the current day. When you switch on 10 minutes after sunset, the lamp goes on when it is realy getting dark. This is very convenient for a garden light.<br>
+2.  Try to set the timers such that they are not conflicting or overlapping. This has not been thoroughly tested and may lead to unexpected behaviour. 
+3. In the journal you can see when timers switch the lamp and when they are calculated.<br><br>
+![timers](https://github.com/user-attachments/assets/c159662e-7edf-4657-9784-7dff14ca7e57)
