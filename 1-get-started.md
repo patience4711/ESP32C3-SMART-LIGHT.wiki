@@ -1,3 +1,10 @@
+### flashing
+Connect the esp via the usb cable to your pc. You can put your esp in programming mode (keep boot button pressed while click rst button) You can flash via the online espressif launchpad. The settings (for an esp32c3) you need:<br>
+- 0x0000  RMakerdimmer_v3.bootloader.bin
+- 0x8000 RMakerdimmer_v3.partitions.bin
+- 0x10000 RMakerdimmer_v3.ino.bin 
+The console shows you what is happening.
+
 ## connect to wifi
 You should have the hardware ready with software installed. Connect the ESP32C3 with an USB cable to your PC. Have a terminal open. Now the esp will boot and  Now you can power up the ESP32_C3. 
 
