@@ -1,5 +1,5 @@
 ## connect to wifi
-You should have the hardware ready with software installed. Now you can power up the ESP32_C3. 
+You should have the hardware ready with software installed. Connect the ESP32C3 with an USB cable to your PC. Have a terminal open. Now the esp will boot and  Now you can power up the ESP32_C3. 
 
 If your device is powered the first time, the blue led lights up continuously. This means that it is not connected to a network and an accesspoint is opened. Open the network settings on a pc/laptop/smartphone and connect to a network 'ESP32C3...etc'. When prompted for a passwd this is 123456789. When connected, open a webbrowser and go to '192.168.4.1 Now you'l get a form where you can fill-up your wifi credentials.
 admin password: This password is needed to access the webinterface of the ESP32-ECU. (default 0000).
