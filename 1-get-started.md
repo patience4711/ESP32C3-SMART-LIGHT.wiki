@@ -1,5 +1,5 @@
 ### flashing
-Connect the esp via the usb cable to your pc. You can put your esp in programming mode (keep boot button pressed while click rst button) You can flash via the online espressif launchpad. You need the file merged.bin and you flash that to address 0x0
+A very convenient way to do this is via espressif launchpad, an onlane flashing tool. Connect the esp via the usb cable to your pc. You can put your esp in programming mode (keep boot button pressed while click rst button). Open espressif launchpad on your browser and connect your ESP. You need the file merged.bin and you flash that to address 0x0
 The console shows you what is happening. When flashed you can disconnect the esp. Now open the arduino serial monitor and reset the esp.
 
 ### connect to wifi
