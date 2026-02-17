@@ -1,7 +1,7 @@
 ## means of controlling
 The lamp can be controlled in several ways. This makes it suitable for all of your applications. We also have the option to make it voice controlled via our domotica software.
 
-1. The webinterface. Via the webinterface we can put the lamp on/of and set the level. When we handle this, eventually timers that have switched on at this moment are disabled. Otherwise, when we switch the lamp off, the timer would put it on again.
+1. The webinterface. Via the webinterface we can switch the lamp on/of. We can handle the slider to set the dim level. With the slider we can also switch off when slided completely to the left. Better is to switch off with the virtual button. When we switch on, the dim level will be the last set dimlevel (when this is 0, the default level is set). When we switch off, eventually timers that have switched on at this moment are disabled. Otherwise, when we switch the lamp off, the timer would put it on again.
 
 2. Via the rainmaker app and google-home we can use voice commands, like "hey google, dimmer on" or "dimmer 20%". 
 
