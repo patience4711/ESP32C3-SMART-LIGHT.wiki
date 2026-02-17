@@ -11,12 +11,15 @@ When we click the small ui button, the current dimlevel will be saved as default
 ### 2. Via the rainmaker app and google-home
 We can use voice commands, like "hey google, dimmer on" or "dimmer 20%". When we say dimmer 20% it goes on when it was off.  If we say 'dimmer 0%' it switches off. Just like moving the slider. When we switch off, a timer that has switched on at that moment will be disabled.
 
-### 3. The optional fysical button. When we click the button the lamp goes on or off. If we hold the button, the level changes in a direction. Next time if we hold the button, this direction is reversed. We can only switch of with the buttonclick. Like above, an eventual timer will be disabled. (override) 
+### 3. The optional fysical button. 
+When we click the button the lamp goes on or off. If we hold the button, the level changes in a direction. Next time if we hold the button, this direction is reversed. We can only switch of with the buttonclick. Like above, an eventual timer will be disabled. (override) 
 
-### 4. Mosquitto. Sending in a message that contains the idx of the device and nvalue=1 in a valid json format, wil switch the lamp. Example {"idx":123,"nvalue":1} will switch the lamp on. a message like {"command":"switchlight","idx":123,"switchcmd":"Set Level","level":30} will switch the lamp on (when it was off to level 30, or when it was on, dim to level 30. 
+### 4. Mosquitto. 
+Sending in a message that contains the idx of the device and nvalue=1 in a valid json format, wil switch the lamp. Example {"idx":123,"nvalue":1} will switch the lamp on. a message like {"command":"switchlight","idx":123,"switchcmd":"Set Level","level":30} will switch the lamp on (when it was off to level 30, or when it was on, dim to level 30. 
 Normally these commands are send by domoticz when we handle the webui or a timer switches on.
 
 This way we can make the lamp go on p.e. when our domotica program sees motion via a sensor. Or other events (timers) that should trigger the lamp.
 
-### 5. Http. When we send an api like ip_of_esp32/SW=ON the lamp goes on, SW-OFF and it goes out. The level can be controlled like so: 'http://ip_of_esp32/submitPwm?pwmVal=80' (max 100). This also overrides an eventual timer.
+### 5. Http. 
+When we send an api like ip_of_esp32/SW=ON the lamp goes on, SW-OFF and it goes off. The level can be controlled like so: 'http://ip_of_esp32/submitPwm?pwmVal=80' (max 100). This also overrides an eventual timer.
 
