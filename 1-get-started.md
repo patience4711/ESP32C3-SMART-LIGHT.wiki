@@ -1,4 +1,4 @@
-### flashing
+### flashing the ESP32C3
 A very convenient way to do this is via espressif launchpad, an online flashing tool. Connect the esp via the usb cable to your pc. You can put your esp in programming mode (keep boot button pressed while click rst button). Open espressif launchpad on your browser and connect your ESP. You need the file merged.bin, you can download it from the readme page.  Flash this file to the ESP on address 0x0.
 The console shows you what is happening. When flashed you can disconnect the esp. Now open the arduino serial monitor and reset the esp.
 
