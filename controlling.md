@@ -2,7 +2,7 @@
 The lamp can be controlled in several ways. There are some important things to know as to the behaviour of the control elements. Below some explanation. 
 
 ### 1. The webinterface. 
-We have 2 control elements here, the ui button and the slider. The button toggles the lamp on/of. When switched on, the light gets the last set dim level. With the slider we can also switch on/of and/or set a dim level. When we slide to a value, the lamp goes on when it was off. Else, the dim level changes. We can also switch off when we slide completely to the left. Better is to switch off with the virtual button because the last dim level is remembered then. (When this is made 0 with the slider, the default level is set). 
+We have 2 control elements here, the ui button and the slider. The button toggles the lamp on/of. When switched on, the lamp fades to the last set dim level. With the slider we can also switch on/of and/or set a dim level. When we slide to a value, the lamp goes on when it was off. Else, the dim level changes. We can also switch off when we slide completely to the left. Better is to switch off with the virtual button because the last dim level is remembered then. (When this is made 0 with the slider, the default level is set). 
 
 When we switch off, a timer that has switched on at that moment, will be disabled. Otherwise, when we switch the lamp off, the timer would put it on again.
 
