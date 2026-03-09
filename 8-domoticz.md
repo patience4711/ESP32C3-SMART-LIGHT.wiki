@@ -7,16 +7,10 @@ In domoticz, set "hardware -> mosquitto -> publish topic" to "index". This means
 is published in "domoticz/out/idx". When your sensor has idx 123 then its messages go to domoticz/out/123.
 Now in your esp device the 'in topic' should be set to domoticz/out/123.
 
-In this topic now only messages appear that are relevant to our device. So when a message arrives like <br>
+In this topic now only messages appear that are relevant to our device. So when a message arrives for a dimmer device, it contains a.o.: <br>
+
 {<br>
-        "Battery" : 255,<br>
-        "dtype" : "Light/Switch",<br>
-        "idx" : 947,<br>
-        "name" : "TIFFANY-EETHOEK", <br>
-        "nvalue" : 0,  // this value determines on (1) or off (0) <br>
-        "stype" : "Switch", <br>
-        "svalue1" : "0", <br>
-        "switchType" : "On/Off", <br>
-        etc. ...<br>
-} <br>
+        "Level" : 0,<br>"idx" : 947,<br>"nvalue" : 0,<br>"svalue1" : "0",<br>"switchType" : "Dimmer",<br>
+}<br>
+
 The software analyzes this and when nvalue == 1 the lamp switches on and the webpage is updated accordingly. 
