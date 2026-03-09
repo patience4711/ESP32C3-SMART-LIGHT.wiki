@@ -13,4 +13,6 @@ In this topic now only messages appear that are relevant to our device. So when 
         "Level" : 0,<br>"idx" : 947,<br>"nvalue" : 0,<br>"svalue1" : "0",<br>"switchType" : "Dimmer",<br>
 }<br>
 
-The software analyzes this and when nvalue == 1 the lamp switches on and the webpage is updated accordingly. 
+In this json the nvalue determines on (1) of (0) or 2(dim)
+So when nvalue == 1 the lamp switches on, when nvalue == 0 the lamp switches off, and when nvalue == 2 the level is set. 
+The webpage is updated accordingly and always reflects the dimmer value and on/off state. 
