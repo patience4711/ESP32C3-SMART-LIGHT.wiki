@@ -1,6 +1,4 @@
 To get mosquitto work with domoticz here are some tips:
-### testing
-To see what is happening you can login on your device where the broker is running (raspberry?). To subscribe to domoticz/out/123, you type in the teminal: <br>**mosquitto_sub -h localhost -t domoticz/out/123** <br>to view all messages that arrive in that topic (from domoticz). In domoticz you can switch the sensor with idx 123 and a message should appear.
 
 ### publish topic
 In domoticz, set "hardware -> mosquitto -> publish topic" to "index". This means that a message from domoticz
@@ -18,3 +16,6 @@ In this topic now only messages appear that are relevant to our device. So when 
 In this json the nvalue determines 'on' (1), 'off' (0) or 'dim' (2)
 So when nvalue == 1 the lamp switches on, when nvalue == 0 the lamp switches off, and when nvalue == 2 the dimlevel is set. 
 The webpage is updated accordingly and always reflects the dimmer value and on/off state. 
+
+### testing
+To see what is happening you can login on your device where the broker is running (raspberry?). To subscribe to domoticz/out/123, you type in the teminal: <br>**mosquitto_sub -h localhost -t domoticz/out/123** <br>to view all messages that arrive in that topic (from domoticz). In domoticz you can switch the sensor with idx 123 and a message should appear.
