@@ -1,4 +1,4 @@
-To get mosquitto work with domoticz here are some tips:
+To get mosquitto nicely work with domoticz here are some tips:
 
 ### publish topic
 In domoticz, set "hardware -> mosquitto -> publish topic" to "index". This means that a message from domoticz
