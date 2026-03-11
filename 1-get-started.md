@@ -13,5 +13,5 @@ in the GH app we can click the +, choose app or services, works with google, esp
 Visit the page "settings" to setup your device. For the timekeeping it is important to provide your geographical position (google) and fill this up in latitude an longitude. This data is needed to calculate the sunrise and sunset at your position. The offset to GMT is also needed, in Central Europe this is +60. When DST applies in your country, check the checkbox. Now click 'save settings' below in the page.
 
 ### security
-The user paswd is by default 0000. If you change that, be sure that you remember it.  You can only reset it via serial monitor. Or reflash the device with flash erase.
+The admin paswd is by default 0000. If you change it, be sure that you remember it.  You can only reset it via serial monitor. Or reflash the device with flash erase.
 
