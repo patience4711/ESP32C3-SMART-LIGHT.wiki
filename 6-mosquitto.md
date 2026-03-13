@@ -10,4 +10,5 @@ These messages are in a json format and contain the idx, the on/of and the dim l
 {"command":"switchlight","idx":981,"nvalue":1}<br>
 {"command":"switchlight","idx":981,"switchcmd":"Set Level","level":50}<br><br>
 
-![mosquitto](https://github.com/user-attachments/assets/3019ed1e-09b6-49d0-9c82-ab80f37608da)
+![mqttsettings2](https://github.com/user-attachments/assets/62ce13ba-d67f-4e52-b166-6eede3939bca)
+
