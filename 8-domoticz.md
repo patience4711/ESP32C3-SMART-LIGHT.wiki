@@ -22,5 +22,5 @@ The ESP dimmer software handles this as follows:<br>
 The webpage is updated accordingly and always reflects the dimmer value and on/off state. 
 
 ### testing
-To see what is happening you can login on your device where the broker is running (raspberry?). To subscribe to domoticz/out/123, you type in the teminal: <br>**mosquitto_sub -h localhost -t domoticz/out/123** <br>to view all messages that arrive in that topic (from domoticz). In domoticz you can switch the involved sensor and a message should appear.
-If you subscribe to domoticz/in you can see whether your esp sends messages to domotics.
+To see what is happening you can login on your device where the broker is running (raspberry?). To subscribe to domoticz/out/123, you type in the teminal: <br>**mosquitto_sub -h localhost -t domoticz/out/123** <br> In domoticz you can switch the involved sensor (with idx 123) and a message should appear.
+If you subscribe to 'domoticz/in' you can see whether your ESP sends messages to domotics.
