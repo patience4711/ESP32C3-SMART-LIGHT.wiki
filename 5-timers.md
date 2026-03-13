@@ -1,6 +1,10 @@
+## timers
+With the build-in timers we can schedule switching of the lamp. For each timer we can set the desired brightnes it should switch. This opens the possibility to have for instance a very energy efficient nightlight.
+
+
 ## setting the timers
-In the relevant webui you can set 4 timers. You can choose wich timer you want to edit in the menu on top of the page. You can enable or disable the timer by checking the active checkbox. When you edit something, click the save button. Then, the timer is saved and re-calculated. If it should be on, according to the timer, the lamp goes on now.<br><br>
-It is possible to assign a dimming level 1 to 100 to each timer. This opens the possibility to have a very energy efficient nightlight.<br><br>
+In the relevant webui you can set 4 timers. You can choose wich timer you want to edit in the menu on top of the page. You can enable or disable the timer by checking the active checkbox. When you are done editing, click the save button. Then, the timer is saved and re-calculated. If it should be on, according to the timer, the lamp goes on now.<br><br>
+<br><br>
 
 ## overlapping
 If timers overlap, the behaviour is as follows: The timers will wait politely for their turn. Only when the current timer is finished, the next one can turn on. The rule of tumb is that as long as a timer switched on, no other timer can overrule that. In general it is better not to overlap too much, especially when there is a new day transition involved. It may result in unexpected behaviour. Please read below.
