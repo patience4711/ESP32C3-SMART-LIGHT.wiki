@@ -1,10 +1,14 @@
 ### flashing the ESP32C3
-A very convenient way to do this is via espressif launchpad, an online flashing tool. Connect the esp via the usb cable to your pc. You can put your esp in programming mode (keep boot button pressed while click rst button). Open espressif launchpad on your browser and connect your ESP. You need the file merged.bin, you can download it from the readme page.  Flash this file to the ESP on address 0x0.
-The console shows you what is happening. When flashed you can disconnect the esp. Now open the arduino serial monitor and reset the esp.
+A very convenient way to do this is via espressif launchpad, an online flashing tool. Connect the esp via the usb cable to your pc. Open espressif launchpad on your browser and connect your ESP. 
+Now you have the option to erase flash. When erased, do not click the reset button otherwise the esp comes in a bootloop. In that case you have put your esp in programming mode (keep boot button pressed while click rst button).
+
+You need the file merged.bin, you can download it from the readme page.  Flash this file to the ESP on address 0x0.
+The console shows you what is happening. When flashed you can disconnect the esp. Now open the arduino serial monitor and reset the esp by powercycle or onboard rst button.
 
 ### connect to wifi
-For the provisioning we make use of a smartphone app "esp rainmaker". Please install this on your phone and use your google account to log-in. (the same account that is used for Googje Home). When the esp was resetted after flashing, a qr-code appears in the serial monitor. When not, push the onboard boot button down for 3 seconds. Now you see wifi reset in the monitor and the qrcode appears. With the rainmaker app you can scan the QR (you should have bluetooth on) and connect the esp to your wifi. 
-Ik happens that this fails, reasons are printed in the serial monitor. Just reset your esp then and start over.
+For the provisioning we make use of a smartphone app "esp rainmaker". Please install this on your phone and use your google account to log-in. (the same account that is used for Googje Home). When the esp was resetted after flashing, a QR-code appears in the serial monitor. When not, push the onboard boot button down for 3 seconds. Now you see wifi reset in the monitor and the QR-code appears. 
+With the rainmaker app you can scan the QR (you should have bluetooth on) and connect the esp to your wifi. 
+This may fail sometimes, reasons are printed in the serial monitor. Just reset your esp then and start over.
 In the end this will succeed and you should be able to find the device with http://esp32.local.
 
 ### Google-Home
