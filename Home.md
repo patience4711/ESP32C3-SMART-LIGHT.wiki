@@ -8,6 +8,6 @@ If we operate the slider, the light goes on at the set dim level. With the small
 
 The menu is only accessable with a admin password. There are links to several settings and information, a reboot command and a factory reset command.
 ### remote control
-We can control the device with voice commands, mosquitto and http commands.
+We can control the device with the web-ui, rainmaker app, voice commands (google home), mosquitto and http commands.
  
 
